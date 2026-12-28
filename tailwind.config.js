@@ -1,0 +1,81 @@
+/** @type {import('tailwindcss').Config} */
+export default {
+  content: ['./index.html', './src/**/*.{js,ts,jsx,tsx}'],
+  theme: {
+    extend: {
+      colors: {
+        bg: 'var(--bg)',
+        panel: 'var(--panel)',
+        panel2: 'var(--panel-2)',
+        panel3: 'var(--panel-3)',
+        line: 'var(--line)',
+        lineStrong: 'var(--line-strong)',
+        ink: 'var(--text)',
+        ink2: 'var(--text-2)',
+        muted: 'var(--muted)',
+        faint: 'var(--faint)',
+        copper: 'var(--copper)',
+        copperStrong: 'var(--copper-strong)',
+        copperInk: 'var(--copper-ink)',
+        copperSoft: 'var(--copper-soft)',
+        copperBorder: 'var(--copper-border)',
+        teal: 'var(--teal)',
+        tealInk: 'var(--teal-ink)',
+        tealSoft: 'var(--teal-soft)',
+        win: 'var(--win)',
+        winInk: 'var(--win-ink)',
+        winSoft: 'var(--win-soft)',
+        loss: 'var(--loss)',
+        lossInk: 'var(--loss-ink)',
+        lossSoft: 'var(--loss-soft)',
+        inputBg: 'var(--input-bg)',
+      },
+      fontFamily: {
+        sans: ['"Inter Variable"', 'Inter', 'system-ui', 'sans-serif'],
+        display: ['"Plus Jakarta Sans Variable"', '"Plus Jakarta Sans"', 'system-ui', 'sans-serif'],
+        mono: ['"JetBrains Mono Variable"', '"JetBrains Mono"', 'ui-monospace', 'monospace'],
+      },
+      borderRadius: {
+        card: '12px',
+        control: '8px',
+      },
+      boxShadow: {
+        soft: '0 18px 50px rgba(0, 0, 0, 0.35)',
+        lift: '0 12px 32px rgba(0, 0, 0, 0.28)',
+      },
+      keyframes: {
+        'fade-in': { from: { opacity: '0' }, to: { opacity: '1' } },
+        'modal-in': {
+          from: { opacity: '0', transform: 'translateY(12px) scale(0.985)' },
+          to: { opacity: '1', transform: 'translateY(0) scale(1)' },
+        },
+        'drawer-in': { from: { transform: 'translateX(100%)' }, to: { transform: 'translateX(0)' } },
+        'drawer-in-left': { from: { transform: 'translateX(-100%)' }, to: { transform: 'translateX(0)' } },
+        'toast-in': {
+          from: { opacity: '0', transform: 'translateY(10px) scale(0.97)' },
+          to: { opacity: '1', transform: 'translateY(0) scale(1)' },
+        },
+        'pop-in': {
+          from: { opacity: '0', transform: 'translateY(4px) scale(0.97)' },
+          to: { opacity: '1', transform: 'translateY(0) scale(1)' },
+        },
+        'tour-pulse': {
+          '0%, 100%': { opacity: '0.9' },
+          '50%': { opacity: '0.45' },
+        },
+        'soft-spin': { to: { transform: 'rotate(360deg)' } },
+      },
+      animation: {
+        'fade-in': 'fade-in 150ms ease-out',
+        'modal-in': 'modal-in 220ms cubic-bezier(0.2, 0.8, 0.2, 1)',
+        'drawer-in': 'drawer-in 260ms cubic-bezier(0.2, 0.8, 0.2, 1)',
+        'drawer-in-left': 'drawer-in-left 240ms cubic-bezier(0.2, 0.8, 0.2, 1)',
+        'toast-in': 'toast-in 200ms cubic-bezier(0.2, 0.8, 0.2, 1)',
+        'pop-in': 'pop-in 140ms ease-out',
+        'tour-pulse': 'tour-pulse 2.2s ease-in-out infinite',
+        'soft-spin': 'soft-spin 900ms linear infinite',
+      },
+    },
+  },
+  plugins: [],
+};
